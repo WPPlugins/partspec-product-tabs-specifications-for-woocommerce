@@ -1,0 +1,96 @@
+/* PartSpec stylesheet — original, unminified source. */
+
+.partspec-editor {
+    --ps-accent: #176c78;
+    padding: 12px 0;
+}
+
+.ps-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: #eef7f7;
+    border-left: 4px solid var(--ps-accent);
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.ps-toolbar strong {
+    font-size: 16px;
+    color: #164b55;
+}
+
+.ps-toolbar span {
+    color: #45535b;
+}
+
+.ps-tab {
+    border: 1px solid #d5dde1;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 0 0 16px;
+    background: #fff;
+}
+
+.ps-head,
+.ps-pair,
+.ps-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.ps-head {
+    margin-bottom: 14px;
+}
+
+.ps-head .ps-title {
+    flex: 1;
+    min-width: 150px;
+    font-weight: 600;
+}
+
+.ps-field {
+    display: block;
+    margin: 12px 0;
+}
+
+.ps-field>span {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.ps-field select {
+    width: 100%;
+    max-width: 500px;
+}
+
+.ps-content {
+    width: 100%;
+}
+
+.ps-pair {
+    margin: 8px 0;
+}
+
+.ps-pair input {
+    flex: 1;
+    min-width: 100px;
+}
+
+.ps-actions .button {
+    border-color: var(--ps-accent);
+    color: var(--ps-accent);
+}
+
+.partspec-wrap {
+    max-width: 1100px;
+}
+
+.partspec-wrap h1 small {
+    font-size: 13px;
+    color: #53636b;
+    margin-left: 8px;
+}

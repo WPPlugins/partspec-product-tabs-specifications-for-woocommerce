@@ -1,0 +1,47 @@
+/* PartSpec stylesheet — original, unminified source. */
+
+.partspec-content {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.partspec-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.partspec-table-wrap {
+    overflow-x: auto;
+    margin: 0 0 1.25em;
+}
+
+.partspec-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: start;
+}
+
+.partspec-table th,
+.partspec-table td {
+    padding: .8em;
+    border: 1px solid currentColor;
+    text-align: start;
+    vertical-align: top;
+}
+
+.partspec-table thead th {
+    background: rgba(128,128,128,.12);
+}
+
+.partspec-table tbody th {
+    font-weight: 600;
+    width: 40%;
+}
+
+.partspec-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
